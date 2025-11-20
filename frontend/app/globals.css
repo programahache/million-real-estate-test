@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+body {
+  background-color: #1C252E;
+}
+   
+#layout {
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+}
+
+@media (min-width: 640px) {
+    #layout {
+        display: grid;
+        grid-template-areas:
+            "aside main main"
+        ;
+        grid-template-columns: auto 1fr;
+        grid-template-rows: 1fr;
+        overflow-x: hidden;
+
+    }
+
+}
+
+main{
+  background-color: #F9F9FC;
+}
+ 
+

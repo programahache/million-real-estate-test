@@ -1,0 +1,237 @@
+{
+	"info": {
+		"_postman_id": "44e3fdb3-da48-4567-a78d-078cfece9362",
+		"name": "Properties API Documentation",
+		"description": "Postman collection for CRUD operations of Properties API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "24064909",
+		"_collection_link": "https://rutmas.postman.co/workspace/rutmas-Workspace~1bbc8a99-3825-4086-8ee7-ca0ff79facd7/collection/24064909-44e3fdb3-da48-4567-a78d-078cfece9362?action=share&source=collection_link&creator=24064909"
+	},
+	"item": [
+		{
+			"name": "Get Properties (with filters)",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:5001/api/properties?name=casa&address=miami&minPrice=1000&maxPrice=5000",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "5001",
+					"path": [
+						"api",
+						"properties"
+					],
+					"query": [
+						{
+							"key": "name",
+							"value": "casa"
+						},
+						{
+							"key": "address",
+							"value": "miami"
+						},
+						{
+							"key": "minPrice",
+							"value": "1000"
+						},
+						{
+							"key": "maxPrice",
+							"value": "5000"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Properties",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:5001/api/properties?name=casa&address=miami&minPrice=1000&maxPrice=5000",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "5001",
+					"path": [
+						"api",
+						"properties"
+					],
+					"query": [
+						{
+							"key": "name",
+							"value": "casa"
+						},
+						{
+							"key": "address",
+							"value": "miami"
+						},
+						{
+							"key": "minPrice",
+							"value": "1000"
+						},
+						{
+							"key": "maxPrice",
+							"value": "5000"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Property by ID",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:5001/api/properties/:id",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "5001",
+					"path": [
+						"api",
+						"properties",
+						":id"
+					],
+					"variable": [
+						{
+							"key": "id",
+							"value": "PUT_ID_HERE"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Create Property",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"idOwner\": \"9999\",\n    \"name\": \"Casa Moderna\",\n    \"addressProperty\": \"Los Angeles, CA\",\n    \"priceProperty\": 750000,\n    \"image\": \"https://placehold.co/600x400\"\n}"
+				},
+				"url": {
+					"raw": "https://localhost:5001/api/properties",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "5001",
+					"path": [
+						"api",
+						"properties"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Update Property",
+			"request": {
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"idOwner\": \"9999\",\n    \"name\": \"Casa Renovada\",\n    \"addressProperty\": \"Los Angeles, CA\",\n    \"priceProperty\": 760000,\n    \"image\": \"https://placehold.co/700x400\"\n}"
+				},
+				"url": {
+					"raw": "https://localhost:5001/api/properties/:id",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "5001",
+					"path": [
+						"api",
+						"properties",
+						":id"
+					],
+					"variable": [
+						{
+							"key": "id",
+							"value": "PUT_ID_HERE"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Delete Property",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:5001/api/properties/:id",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "5001",
+					"path": [
+						"api",
+						"properties",
+						":id"
+					],
+					"variable": [
+						{
+							"key": "id",
+							"value": "PUT_ID_HERE"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "baseUrl",
+			"value": ""
+		}
+	]
+}

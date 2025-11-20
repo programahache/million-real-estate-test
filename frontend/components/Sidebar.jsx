@@ -23,7 +23,7 @@ export default function Sidebar() {
                 </span>
                 <ul className="flex flex-col gap-1 mt-3">
                     <li>
-                        <button onClick={() => router.push('/dashboard')} className="w-full flex items-center gap-3 text-white hover:bg-gray-800/50 p-3 rounded-lg cursor-pointer transition-all duration-200 group">
+                        <button onClick={() => router.push('/')} className="w-full flex items-center gap-3 text-white hover:bg-gray-800/50 p-3 rounded-lg cursor-pointer transition-all duration-200 group">
                             <HiHome className="w-5 h-5 text-gray-400 group-hover:text-blue-400 transition-colors" />
                             <span className="font-medium">Propiedades</span>
                         </button>
